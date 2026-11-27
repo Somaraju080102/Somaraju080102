@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Naga Venkata Somaraju</h1>
 <h3 align="center">Backend Engineering • Linux • Cloud </h3>
 
-🔭 Exploring Cloud, Distributed Systems, and Backend Engineering
+🔭 Exploring Data Engineering, Cloud & Distributed Systems (still debugging with Linux, always)
 
 💻 Building with Java, Spring Boot, PostgreSQL, Docker, and Linux
 
