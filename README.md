@@ -14,9 +14,9 @@
 <br>
 
 
-- 🔭 I’m currently working on [Linuxmate](https://github.com/Somaraju080102/linuxmate.git)
+- 🔭 I’m currently working on [dbt-pracitce](https://github.com/Somaraju080102/dbt-practice.git)
 
-- 🌱 I’m currently learning * Cloud Architecture, DevOps, and Distributed Systems**
+- 🌱 I’m currently learning * Data Engineering , Databricks **
 
 - 👨‍💻 All of my projects are available at [https://github.com/Somaraju080102?tab=repositories](https://github.com/Somaraju080102?tab=repositories)
 
